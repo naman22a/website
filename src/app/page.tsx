@@ -47,7 +47,9 @@ const Index = () => {
                 </Suspense>
             </ErrorBoundary>
             <ContactSection />
-            <Footer />
+            <Suspense fallback={<span>Loading time…</span>}>
+                <Footer />
+            </Suspense>
             <TerminalEasterEgg />
             {/*
             <BlogsSection />
