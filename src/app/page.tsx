@@ -1,10 +1,12 @@
 import React from 'react';
+import Navbar from '@/components/Navbar';
 
 const Index: React.FC = () => {
     return (
         <div className="min-h-screen bg-background">
             <div className="scanline" />
-            {/* <Navbar />
+            <Navbar />
+            {/*
             <HeroSection />
             <CurrentlyWorkingOn />
             <ExperienceSection />
